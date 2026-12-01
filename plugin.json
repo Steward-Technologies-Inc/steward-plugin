@@ -8,7 +8,7 @@
     "url": "https://stewardflows.com"
   },
   "homepage": "https://stewardflows.com",
-  "license": "LicenseRef-Steward-Plugin",
+  "license": "MIT",
   "keywords": ["credit cards", "rewards", "points", "card offers", "loyalty"],
   "extensions": {
     "com.openai": {

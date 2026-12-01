@@ -8,6 +8,6 @@
     "url": "https://stewardflows.com"
   },
   "homepage": "https://stewardflows.com",
-  "license": "LicenseRef-Steward-Plugin",
+  "license": "MIT",
   "privacyPolicyUrl": "https://stewardflows.com/privacy"
 }
