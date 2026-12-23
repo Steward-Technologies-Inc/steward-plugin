@@ -5,7 +5,8 @@ your saved card-linked offers, loyalty status and points. When you are deciding 
 buy something, which card to use, or whether to pay cash or points for a flight or hotel,
 the assistant can read what applies to you and say which option comes out ahead and why.
 
-Steward advises only. It never buys, books, activates an offer or transfers points.
+Steward provides informational suggestions only and is not financial advice. It never buys,
+books, activates an offer or transfers points.
 
 ## What is in this plugin
 
