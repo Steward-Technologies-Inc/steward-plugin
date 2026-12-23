@@ -33,9 +33,9 @@ server URL and OAuth as the sign-in method. Once Steward is listed in ChatGPT's 
 you can connect from there instead.
 
 Either way you are sent to Steward to sign in, then shown a list of what the assistant may
-read, each with its own checkbox: wallet, offers, points, loyalty, trips, goals, spending
-summaries, saved merchants and saved notes. Untick anything you do not want to share and
-press Allow. Nothing is shared before that.
+read, each with its own checkbox: rewards profile, wallet, card credits, card settings,
+offers, points, loyalty, trips, goals, spending summaries, saved merchants and saved notes.
+Untick anything you do not want to share and press Allow. Nothing is shared before that.
 
 ## Things to ask
 
@@ -47,8 +47,13 @@ press Allow. Nothing is shared before that.
 
 ## Disconnect
 
-In the Steward app, open Connected Assistants and remove the assistant. Access ends
-immediately. You can also disconnect from the assistant's own settings.
+Start connecting the assistant again. After you sign in, the page that lists what it may
+read has a Manage connected assistants section, where you can remove any assistant without
+allowing anything new. Access ends immediately.
+
+To end every assistant's access at once, open the Steward app and choose Sign Out of All
+Devices in Settings, under Account. That also signs you out of Steward everywhere. You can
+also remove Steward in the assistant's own settings.
 
 ## Privacy
 
