@@ -5,7 +5,8 @@ your saved card-linked offers, loyalty status and points. When you are deciding 
 buy something, which card to use, or whether to pay cash or points for a flight or hotel,
 the assistant can read what applies to you and say which option comes out ahead and why.
 
-Steward advises only. It never buys, books, activates an offer or transfers points.
+Steward provides informational suggestions only and is not financial advice. It never buys,
+books, activates an offer or transfers points.
 
 ## What is in this plugin
 
@@ -13,6 +14,19 @@ Steward advises only. It never buys, books, activates an offer or transfers poin
   runs on your machine and the plugin contains no code.
 - One skill, `steward-purchase-decisions`, that tells the assistant when Steward is
   relevant and how to present what it returns.
+
+## Where your data goes
+
+- This plugin connects to one address, `https://api.stewardflow.com/mcp`. Steward
+  Technologies owns both `stewardflow.com`, which runs the Steward service, and
+  `stewardflows.com`, which is the public website.
+- You sign in on Steward's own page at `api.stewardflow.com`. The plugin contains no keys
+  or passwords and never asks for any.
+- To answer a question, the assistant sends Steward the details of that lookup, such as a
+  merchant name, a purchase amount or a card name. Those details can come from what you
+  typed. Steward returns the saved data you allowed when you connected.
+- The plugin does not upload files or chat transcripts, and it reads your Steward data
+  without changing it.
 
 ## What you need
 

@@ -1,7 +1,7 @@
 {
   "name": "steward-rewards",
   "displayName": "Steward Rewards",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Checks your own cards, saved card offers, rewards and points when you compare where to buy something or whether to pay cash or points.",
   "author": {
     "name": "Steward Technologies",
