@@ -14,7 +14,7 @@ Steward advises only. It never buys, books, activates an offer or transfers poin
 - One skill, `steward-purchase-decisions`, that tells the assistant when Steward is
   relevant and how to present what it returns.
 
-The `chatgpt` folder holds the manifests for the ChatGPT version. Claude does not use them.
+The `chatgpt` folder holds reference copies of the ChatGPT manifests. Claude does not use them.
 
 ## What you need
 
