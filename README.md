@@ -25,10 +25,11 @@ folder are the ChatGPT manifests.
   `stewardflows.com`, which is the public website.
 - You sign in on Steward's own page at `api.stewardflow.com`. The plugin contains no keys
   or passwords and never asks for any.
-- To answer a question, the assistant sends Steward only what that lookup needs, such as a
-  merchant name, a purchase amount or a card name. Steward returns the saved data you
-  allowed when you connected.
-- The assistant does not send Steward your files or your conversation.
+- To answer a question, the assistant sends Steward the details of that lookup, such as a
+  merchant name, a purchase amount or a card name. Those details can come from what you
+  typed. Steward returns the saved data you allowed when you connected.
+- The plugin does not upload files or chat transcripts, and it reads your Steward data
+  without changing it.
 
 ## What you need
 
