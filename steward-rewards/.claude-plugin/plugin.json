@@ -1,6 +1,6 @@
 {
-  "name": "steward",
-  "displayName": "Steward",
+  "name": "steward-rewards",
+  "displayName": "Steward Rewards",
   "version": "0.1.0",
   "description": "Checks your own cards, saved card offers, rewards and points when you compare where to buy something or whether to pay cash or points.",
   "author": {
