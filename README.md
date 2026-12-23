@@ -18,6 +18,18 @@ books, activates an offer or transfers points.
 The Claude plugin is in the `steward-rewards` folder. `plugin.json` and `mcp.json` in this
 folder are the ChatGPT manifests.
 
+## Where your data goes
+
+- This plugin connects to one address, `https://api.stewardflow.com/mcp`. Steward
+  Technologies owns both `stewardflow.com`, which runs the Steward service, and
+  `stewardflows.com`, which is the public website.
+- You sign in on Steward's own page at `api.stewardflow.com`. The plugin contains no keys
+  or passwords and never asks for any.
+- To answer a question, the assistant sends Steward only what that lookup needs, such as a
+  merchant name, a purchase amount or a card name. Steward returns the saved data you
+  allowed when you connected.
+- The assistant does not send Steward your files or your conversation.
+
 ## What you need
 
 A Steward account. Create one in the Steward app for iPhone, add the cards you carry, and
