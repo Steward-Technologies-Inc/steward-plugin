@@ -14,7 +14,8 @@ Steward advises only. It never buys, books, activates an offer or transfers poin
 - One skill, `steward-purchase-decisions`, that tells the assistant when Steward is
   relevant and how to present what it returns.
 
-The `chatgpt` folder holds reference copies of the ChatGPT manifests. Claude does not use them.
+The Claude plugin is in the `steward-rewards` folder. `plugin.json` and `mcp.json` in this
+folder are the ChatGPT manifests.
 
 ## What you need
 
