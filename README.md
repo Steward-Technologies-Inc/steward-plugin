@@ -1,4 +1,4 @@
-# Steward
+# Steward Rewards
 
 Steward connects an AI assistant to your own Steward account: the cards in your wallet,
 your saved card-linked offers, loyalty status and points. When you are deciding where to
@@ -13,6 +13,8 @@ Steward advises only. It never buys, books, activates an offer or transfers poin
   runs on your machine and the plugin contains no code.
 - One skill, `steward-purchase-decisions`, that tells the assistant when Steward is
   relevant and how to present what it returns.
+
+The `chatgpt` folder holds the manifests for the ChatGPT version. Claude does not use them.
 
 ## What you need
 
